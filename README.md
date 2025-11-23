@@ -53,7 +53,7 @@ Pour chaque fonction, le notebook inclut :
 ## 👥 Auteurs
 
 - Nangmo Feulfack Annick Duplesse (21S2530)    
-- Nguefack Tangomo Chris Arthur (0000000)  
+- Nguefack Tangomo Chris Arthur (25G2055)  
 
 **Superviseur :** Pr. Paulin Melatagia
 
